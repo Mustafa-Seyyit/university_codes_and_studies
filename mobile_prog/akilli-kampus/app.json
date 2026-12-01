@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Akıllı Kampüs",
+    "slug": "akilli-kampus",
+    "version": "2.0.0",
+    "scheme": "akillikampus",
+    "platforms": ["android", "ios"],
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "ios": {
+      "bundleIdentifier": "tr.akillikampus.mobil",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "tr.akillikampus.mobil",
+      "allowBackup": false,
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#103B32",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      ["expo-splash-screen", {
+        "backgroundColor": "#103B32",
+        "image": "./assets/adaptive-icon.png",
+        "imageWidth": 144
+      }],
+      ["expo-image-picker", {
+        "cameraPermission": "Kampüsteki sorunu fotoğraflamak için kameraya erişim gerekiyor.",
+        "photosPermission": "Bildirime eklemek istediğiniz fotoğrafı seçmek için erişim gerekiyor.",
+        "microphonePermission": false
+      }],
+      ["expo-location", {
+        "locationWhenInUsePermission": "Bildirimin konumunu belirlemek için uygulama açıkken konumunuza erişim gerekiyor.",
+        "locationAlwaysAndWhenInUsePermission": false,
+        "locationAlwaysPermission": false,
+        "motionUsagePermission": false,
+        "locationFullAccuracyPermission": false
+      }]
+    ]
+  }
+}
